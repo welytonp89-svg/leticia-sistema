@@ -1,9 +1,9 @@
 {
- "version": "1.1.0",
+ "version": "1.1.1",
  "files": {
   "index.html": "ebe462dc5062c03a896bb85cb9656eaeb796f083b3e61661df0b25dab16b6d37",
-  "app.js": "5f1113846af48f0b20d5b95c27745b58ca83d9471bc35b32b8e578a7bf9b68e3",
+  "app.js": "02d9616a80872383403cf6ffea94031004231b026cfd1feb3a371a2782d15e19",
   "style.css": "6fc7e70163675ee47f57f92d1f9bccf546485d75baec2458de8db415c4f49f99"
  },
- "notes": "Opcoes em abas, blocos, programacao externa, automix, ECAD"
+ "notes": "Hora certa com minutos (a cada 5, 10, 15, 30 ou 60 min)"
 }
