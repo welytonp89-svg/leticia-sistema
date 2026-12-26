@@ -1,9 +1,9 @@
 {
- "version": "1.1.1",
+ "version": "1.1.2",
  "files": {
   "index.html": "ebe462dc5062c03a896bb85cb9656eaeb796f083b3e61661df0b25dab16b6d37",
-  "app.js": "02d9616a80872383403cf6ffea94031004231b026cfd1feb3a371a2782d15e19",
+  "app.js": "04a6c6e524e928a725b0e11f9f14f80dc95f267cf9d88cecbb127ceb9d902adc",
   "style.css": "6fc7e70163675ee47f57f92d1f9bccf546485d75baec2458de8db415c4f49f99"
  },
- "notes": "Hora certa com minutos (a cada 5, 10, 15, 30 ou 60 min)"
+ "notes": "Item RELOGIO na aba hora: fala a hora de agora"
 }
