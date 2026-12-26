@@ -1,9 +1,9 @@
 {
- "version": "1.1.11",
+ "version": "1.1.12",
  "files": {
   "index.html": "0b8853c0142f101234b866fd4a8a2e33416e6c252aeb90a1290cd1ac2f4dd698",
-  "app.js": "91a92569890b70585d7bd6041842c16b7c1851b927ccd2c53563de4edb3c61ae",
+  "app.js": "2dd3fa36939601d33b5996c26ec589bcb008f7bd71c6e68aaad35d02112ff961",
   "style.css": "7d30be6a4af3c4975f369d784101a594767191bb277deb978b5c53d884a23f9e"
  },
- "notes": "Janela Atualizar banco no estilo do Radiovision (completa, parcial, limpa)"
+ "notes": "Pasta do sistema RV3 com subpastas do Radiovision (precisa do programa novo); vozes RELOGIO N."
 }
