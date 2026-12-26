@@ -1,9 +1,9 @@
 {
- "version": "1.1.5",
+ "version": "1.1.6",
  "files": {
   "index.html": "ebe462dc5062c03a896bb85cb9656eaeb796f083b3e61661df0b25dab16b6d37",
-  "app.js": "bc8f4598af5d8e2c0cf6dde65b06dc15389ca168f428cdf8f498fbda8ab6b34c",
+  "app.js": "30758e6055a019143f6c798dc7be5b74e1479b9a8298d44bb09c8b29080fde37",
   "style.css": "6fc7e70163675ee47f57f92d1f9bccf546485d75baec2458de8db415c4f49f99"
  },
- "notes": "Relogio: uma linha por voz (pasta em hora), Enter insere, hora reconferida ao abrir"
+ "notes": "Relogio igual ao Radiovision: uma linha, um audio, aba hora so com as vozes"
 }
