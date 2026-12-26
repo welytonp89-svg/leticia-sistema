@@ -272,3 +272,20 @@ input[type=checkbox]{accent-color:var(--cy2);width:13px;height:13px}
 .blo-list{max-height:170px;overflow:auto;border:1px solid #324066;background:#0f1830}
 .blo-list tr.selrow td{background:#1f6f9f;color:#fff}
 .blo-list tr{cursor:pointer}
+/* janela Atualizar banco de dados (estilo Radiovision) */
+.updwin{width:100%;font:12px "Segoe UI"}
+.updsec{color:#ff6b6b;font-weight:700;margin-bottom:6px}
+.updgrid{display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;margin-bottom:10px}
+.updhd{display:flex;align-items:center;gap:6px;color:#c3d6f7}
+.updhd select{flex:1;min-width:0;background:#17263d;color:#e6eefc;border:1px solid #34476a;border-radius:3px;padding:2px}
+.updrow{display:flex;align-items:center;gap:6px;margin:3px 0}
+.updlbl{color:#ff8b8b;font-weight:700;white-space:nowrap}
+.updlbl.red{color:#d14b5a;margin-left:10px}
+.updro{flex:1;min-height:17px;background:#000;border:1px solid #34476a;color:#7fe0a0;font:12px Consolas,monospace;padding:0 5px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.updro.sm{flex:0 0 74px;text-align:right}
+.updbtns{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin:10px 0}
+.updcol{display:flex;flex-direction:column;gap:6px}
+.updbrow{display:flex;align-items:center;gap:8px}
+.updbtn{padding:6px 12px;min-width:170px}
+.updbtn:disabled{opacity:.5}
+.updlog{width:100%;height:120px;background:#fff;color:#111;border:1px solid #34476a;font:12px Consolas,monospace;box-sizing:border-box;resize:none}
