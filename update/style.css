@@ -259,3 +259,7 @@ input[type=checkbox]{accent-color:var(--cy2);width:13px;height:13px}
 .fr.sel .c2,.fr.sel span:last-child{color:#fff}
 #datebox b{white-space:nowrap;font-size:13px;letter-spacing:.4px}
 #datebox{min-width:0}
+.passos{display:flex;flex-direction:column;gap:5px}
+.passo{display:flex;align-items:center;gap:6px;background:#1c2740;padding:4px 6px;border:1px solid #324066}
+.passo .n{width:22px;color:#9db4dd}
+.passo button{padding:1px 7px}

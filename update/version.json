@@ -1,9 +1,9 @@
 {
- "version": "1.0.1",
+ "version": "1.0.2",
  "files": {
-  "index.html": "d1959d71044502040d404ee9685f767d74653967b894e27ad10fcf857286630e",
-  "app.js": "1cf92f07089cb1b63903a711b9ebf2894f82a0b435bc038eb3c8bd7b0a7a62f0",
-  "style.css": "9571bc5c48802f7a3870726282251de7e9dfb25f80288602f8f18c7d6128dd61"
+  "index.html": "ebe462dc5062c03a896bb85cb9656eaeb796f083b3e61661df0b25dab16b6d37",
+  "app.js": "8a7df682d8e43b8793fdb3013254a118634e3b4266d1c7b3d4c7c7c17ac64977",
+  "style.css": "755fef6861ae08575e85e82e6a6edcfd1a94f39ccd2fd558c697b570df93d38b"
  },
- "notes": "Primeira atualizacao automatica"
+ "notes": "Gerar Programacao por etapas (pasta e tempo)"
 }
