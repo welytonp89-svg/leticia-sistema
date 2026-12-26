@@ -1,9 +1,9 @@
 {
- "version": "1.1.4",
+ "version": "1.1.5",
  "files": {
   "index.html": "ebe462dc5062c03a896bb85cb9656eaeb796f083b3e61661df0b25dab16b6d37",
-  "app.js": "aa79dcfe616bca3f3a0e37f7a50d66630eaee5bb325c84694aaed809865fbff6",
+  "app.js": "bc8f4598af5d8e2c0cf6dde65b06dc15389ca168f428cdf8f498fbda8ab6b34c",
   "style.css": "6fc7e70163675ee47f57f92d1f9bccf546485d75baec2458de8db415c4f49f99"
  },
- "notes": "Relogio: fala hora e minutos no estilo do Radiovision, sem opcoes na linha"
+ "notes": "Relogio: uma linha por voz (pasta em hora), Enter insere, hora reconferida ao abrir"
 }
