@@ -1,9 +1,9 @@
 {
- "version": "1.1.8",
+ "version": "1.1.9",
  "files": {
-  "index.html": "a3566139b2676afcf0c2983d02eea8aa55376560b5f8f2faa655c31cbba3be3e",
-  "app.js": "760ca979be033a7133403a91883c40ec01d07dc55ad2096b32db828da751dd51",
+  "index.html": "d4417337c5441070d9a08cbc30a4f5ac85c7c802c4a15dc65d51c31707c4a6ad",
+  "app.js": "e1b88b9ff77b6d9f424f7fbdabf670077f5f4b12458115dd810de8028bbc0558",
   "style.css": "6fc7e70163675ee47f57f92d1f9bccf546485d75baec2458de8db415c4f49f99"
  },
- "notes": "Botao da esquerda toca so o item selecionado; hora certa so com vozes da pasta hora"
+ "notes": "Novo nome RadioLeticia; CEP descobre a cidade (temperatura) na instalação e em Opções."
 }
