@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Letícia Sistema</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' file: data: blob:; media-src 'self' file: blob: data:; img-src 'self' file: data:; connect-src 'self' https://api.open-meteo.com https://geocoding-api.open-meteo.com https://raw.githubusercontent.com http://127.0.0.1:8765">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- BIBLIOTECA -->
+  <section id="lib" class="panel">
+    <div id="tabs"></div>
+    <div id="brand"><span>LETÍCIA</span> SISTEMA <i>1</i></div>
+    <div id="wbtns"><button id="wMin" title="Minimizar">&#8211;</button><button id="wClose" title="Fechar">&#10005;</button></div>
+    <div id="libbody">
+      <div id="folders">
+        <div class="hdr"><b>Pastas</b><input id="fsearch" placeholder="buscar..." spellcheck="false"><button id="fok" title="Aplicar seleção">ok</button></div>
+        <div id="folderlist"></div>
+      </div>
+      <div id="files">
+        <div class="thead"><span class="c0"></span><span class="c1">NOME DO ARQUIVO</span><span class="c2">DURAÇÃO</span></div>
+        <div id="filelist"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEIO -->
+  <section id="mid">
+    <div id="left">
+      <div id="mini" class="panel">
+        <div class="mini-top"><span>Mini Palheta</span><button id="btnSuper">Super Palheta</button></div>
+        <div id="minigrid"></div>
+        <div class="mini-bot">
+          <button id="btnPalConfig">Config</button>
+          <span id="palName">&lt;sem nome&gt;</span>
+          <span class="spin"><button id="palPrev">▲</button><b id="palNum">1</b><button id="palNext">▼</button></span>
+        </div>
+      </div>
+      <div id="temp" class="panel">
+        <div class="graph">GRAPH</div>
+        <div class="tbody">
+          <div class="tsel"><span class="on" data-k="0" title="Temperatura">T1</span><span data-k="1" title="Sensação térmica">T2</span><span data-k="2" title="Umidade do ar">T3</span><em id="tcity">SEM SENSOR!</em></div>
+          <div class="tval"><b id="tval">--.-</b><span id="tunit">°C</span><div class="hr">HORA<br><u id="thr">--:--</u></div></div>
+          <div class="tmm" id="tmm">MIN: --.- &nbsp; MAX: --.-</div>
+        </div>
+      </div>
+      <div id="clockbox" class="panel">
+        <div id="clock">00:00<small>00</small></div>
+        <div id="datebox"><b id="weekday">—</b><span id="datefull">--/---</span><i>(clique aqui para cadastrar datas comemorativas)</i></div>
+      </div>
+    </div>
+
+    <div id="plwrap" class="panel">
+      <div class="plhead">
+        <span class="vis">Visualização
+          <button class="v on" data-v="1">1</button><button class="v" data-v="2">2</button><button class="v" data-v="3">3</button><button class="v" data-v="4">4</button>
+        </span>
+        <span id="curname">— nada no ar —</span>
+        <button id="btnLimpar">Limpar Programação</button>
+      </div>
+      <div id="playlist"></div>
+    </div>
+  </section>
+
+  <!-- BAIXO -->
+  <section id="bottom">
+    <div id="cmds" class="panel">
+      <button id="bSalvar">Salvar Programação</button>
+      <button id="bCarregar">Carregar Programação</button>
+      <button id="bRelatorio">Relatório de Irradiação e Áudios</button>
+      <button id="bAleatoria">Gerar Programação Aleatória</button>
+      <button id="bProg">Programação Externa</button>
+      <button id="bOpcoes">Opções &amp; Preferências</button>
+    </div>
+    <div id="texts" class="panel">
+      <div class="ttabs"><button class="tt on" data-t="msg">Mensagens e Texto</button><button class="tt" data-t="ouv">Ouvintes / Notícias</button><button class="tt" data-t="fut">Prg. Futuras/Atrasadas</button></div>
+      <div id="tmsg" class="tpane on"><div id="palshow"></div><textarea id="msgarea" spellcheck="false" placeholder="Digite aqui os recados, textos do locutor e avisos."></textarea></div>
+      <div id="touv" class="tpane"><textarea id="ouvarea" spellcheck="false" placeholder="Pedidos dos ouvintes, recados e notícias."></textarea></div>
+      <div id="tfut" class="tpane"><div id="futlist"></div></div>
+      <div class="statusbar"><span id="sbTime">00:00:00</span><span id="sbMode" title="Clique para alternar AUTO / MANUAL">AUTO</span><span id="sbVol" title="Volume geral">100%</span><span id="sbUpd" style="display:none;color:#ffd23b;cursor:pointer" title="Clique para reiniciar e aplicar"></span><input id="volrange" type="range" min="0" max="100" value="100"></div>
+    </div>
+    <div id="transport" class="panel">
+      <div class="ttitle">Tempos e Controle</div>
+      <div class="tcols">
+        <div class="tinfo">
+          <label>Total Programado</label><div class="lcd" id="lcdTotal">00:00:00</div>
+          <label>Finalização / Modulação</label>
+          <div id="vu"><div class="bar"><i id="vuL"></i></div><div class="bar"><i id="vuR"></i></div></div>
+          <label>Falta Tocar</label><div class="lcd" id="lcdFalta">-00:00:00</div>
+        </div>
+        <div id="pad">
+          <button id="tPause" title="Pausar / Continuar">❚❚</button>
+          <button id="tPrev" title="Recomeçar a faixa no ar">|◀</button>
+          <button id="tPlay" title="Tocar">▶</button>
+          <button id="tNext" title="Próxima (mixa)">▶|</button>
+          <button id="tStop" title="Parar">■</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+<div id="layer"></div>
+<div id="ctxmenu"></div>
+<script src="app.js"></script>
+</body>
+</html>
