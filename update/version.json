@@ -1,9 +1,9 @@
 {
- "version": "1.0.2",
+ "version": "1.1.0",
  "files": {
   "index.html": "ebe462dc5062c03a896bb85cb9656eaeb796f083b3e61661df0b25dab16b6d37",
-  "app.js": "8a7df682d8e43b8793fdb3013254a118634e3b4266d1c7b3d4c7c7c17ac64977",
-  "style.css": "755fef6861ae08575e85e82e6a6edcfd1a94f39ccd2fd558c697b570df93d38b"
+  "app.js": "5f1113846af48f0b20d5b95c27745b58ca83d9471bc35b32b8e578a7bf9b68e3",
+  "style.css": "6fc7e70163675ee47f57f92d1f9bccf546485d75baec2458de8db415c4f49f99"
  },
- "notes": "Gerar Programacao por etapas (pasta e tempo)"
+ "notes": "Opcoes em abas, blocos, programacao externa, automix, ECAD"
 }

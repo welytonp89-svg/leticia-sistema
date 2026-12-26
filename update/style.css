@@ -263,3 +263,12 @@ input[type=checkbox]{accent-color:var(--cy2);width:13px;height:13px}
 .passo{display:flex;align-items:center;gap:6px;background:#1c2740;padding:4px 6px;border:1px solid #324066}
 .passo .n{width:22px;color:#9db4dd}
 .passo button{padding:1px 7px}
+.otabs{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:8px}
+.otabs button{padding:3px 10px;background:#243457;border:1px solid #3a4b78;color:#cfe0ff}
+.otabs button.on{background:#1f6f9f;color:#fff}
+.opage{min-height:330px;max-height:62vh;overflow:auto;padding-right:4px}
+.sec{font-weight:700;color:#8fd0ff;border-bottom:1px solid #2b3d66;margin-top:6px;padding-bottom:2px}
+.opage .frm{grid-template-columns:200px 1fr}
+.blo-list{max-height:170px;overflow:auto;border:1px solid #324066;background:#0f1830}
+.blo-list tr.selrow td{background:#1f6f9f;color:#fff}
+.blo-list tr{cursor:pointer}
