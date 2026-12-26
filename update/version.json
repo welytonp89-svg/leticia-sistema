@@ -1,9 +1,9 @@
 {
- "version": "1.1.7",
+ "version": "1.1.8",
  "files": {
-  "index.html": "ebe462dc5062c03a896bb85cb9656eaeb796f083b3e61661df0b25dab16b6d37",
-  "app.js": "9ac8032e8735644c6ed10165324cdf1e7829702f232e666e8aec1211a90c2d4f",
+  "index.html": "a3566139b2676afcf0c2983d02eea8aa55376560b5f8f2faa655c31cbba3be3e",
+  "app.js": "760ca979be033a7133403a91883c40ec01d07dc55ad2096b32db828da751dd51",
   "style.css": "6fc7e70163675ee47f57f92d1f9bccf546485d75baec2458de8db415c4f49f99"
  },
- "notes": "Hora certa: so as vozes que o usuario coloca na pasta hora"
+ "notes": "Botao da esquerda toca so o item selecionado; hora certa so com vozes da pasta hora"
 }
