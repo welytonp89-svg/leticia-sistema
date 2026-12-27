@@ -5,7 +5,7 @@
   --lcd:#0a1c28;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;background:var(--bg);color:var(--txt);font:12px/1.25 "Segoe UI",Tahoma,Arial,sans-serif;overflow:hidden;user-select:none}
+html,body{height:100%;background:var(--bg);color:var(--txt);font:12px/1.25 "Segoe UI",Tahoma,Arial,sans-serif;overflow:hidden;overflow:clip;user-select:none}
 button{font:inherit;color:var(--txt);cursor:pointer;border:1px solid var(--edge);border-radius:4px;
   background:linear-gradient(#22375c,#14233f);padding:3px 8px;box-shadow:inset 0 1px 0 #4d6a9d55}
 button:hover{background:linear-gradient(#2d4a7a,#1a2f55);border-color:var(--cy2)}
@@ -65,7 +65,7 @@ input[type=checkbox]{accent-color:var(--cy2);width:13px;height:13px}
 .empty{color:var(--mut);padding:14px;font-style:italic}
 
 /* ---- meio ---- */
-#mid{display:grid;grid-template-columns:290px 1fr;gap:6px;min-height:0}
+#mid{display:grid;grid-template-columns:290px 1fr;gap:6px;min-height:0;overflow:hidden}
 #left{display:flex;flex-direction:column;gap:6px;min-height:0}
 #mini{padding:6px}
 .mini-top{display:flex;justify-content:space-between;align-items:center;color:#8aa3cf;letter-spacing:2px;font-size:10px;text-transform:uppercase;margin-bottom:5px}
@@ -102,7 +102,7 @@ input[type=checkbox]{accent-color:var(--cy2);width:13px;height:13px}
 #datebox span{color:var(--cy);font-size:12px}
 #datebox i{font-size:8px;line-height:1.1;color:#6781aa;cursor:pointer}
 
-#plwrap{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+#plwrap{display:flex;flex-direction:column;min-height:0;overflow:hidden;contain:size}
 .plhead{display:flex;align-items:center;gap:10px;padding:4px 8px;background:#0c1830;border-bottom:1px solid var(--edge2);font-size:11px}
 .vis{color:#8aa3cf}
 .vis .v{padding:0 6px;margin-left:3px;border-radius:50%;font-size:10px}
@@ -289,3 +289,14 @@ input[type=checkbox]{accent-color:var(--cy2);width:13px;height:13px}
 .updbtn{padding:6px 12px;min-width:170px}
 .updbtn:disabled{opacity:.5}
 .updlog{width:100%;height:120px;background:#fff;color:#111;border:1px solid #34476a;font:12px Consolas,monospace;box-sizing:border-box;resize:none}
+
+/* aba Ouvintes: WhatsApp Web (fica carregado mesmo escondido para continuar recebendo) */
+#touv:not(.on){display:flex;position:fixed;left:-4000px;top:0;width:760px;height:520px}
+#touv webview{flex:1;min-height:0;width:100%;border:0;background:#111}
+.whatsmsg{padding:10px;color:#8bf0c8;font:12px Segoe UI,Arial,sans-serif}
+.tt.novo{color:#2ee572;font-weight:bold}
+
+/* aberta, a aba Ouvintes vira uma janela grande por cima do programa */
+#touv.on{position:fixed;z-index:60;left:5%;top:4%;width:90%;height:90%;margin:0;border:2px solid #2ee572;box-shadow:0 0 0 9999px rgba(0,0,0,.55)}
+.whatshead{display:flex;align-items:center;justify-content:space-between;background:#0d2a1c;color:#d8ffe9;padding:4px 10px;font:bold 12px Segoe UI,Arial,sans-serif}
+.whatshead button{background:#1b5e3c;color:#fff;border:1px solid #2ee572;padding:2px 12px;cursor:pointer}

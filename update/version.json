@@ -1,9 +1,9 @@
 {
- "version": "1.1.15",
+ "version": "1.1.16",
  "files": {
-  "index.html": "0b8853c0142f101234b866fd4a8a2e33416e6c252aeb90a1290cd1ac2f4dd698",
-  "app.js": "d35b3877a5dd6e9fa960e0d808933c4186fa034620da03d8c22d07b12306664b",
-  "style.css": "7d30be6a4af3c4975f369d784101a594767191bb277deb978b5c53d884a23f9e"
+  "index.html": "19e94d5dc2c979d2377674dd4fec9411005f086dd74cd0b98dfd0895a97965e7",
+  "app.js": "7a1ba3ef91f8db83500a969b4d08bc99fbe71eeac48b2f3b78d89ac67cbf697e",
+  "style.css": "6df79caa826bd699b928550e6ccfffee52ce80cfbe47169aa3472cb60f719755"
  },
- "notes": "Atualizar banco: so a aba escolhida (em qualquer disco) e o disco escolhido fica salvo"
+ "notes": "Mixagem lenta (4 s), volume padronizado, aba Ouvintes com WhatsApp, pergunta Agora/Mais tarde, tela firme"
 }
