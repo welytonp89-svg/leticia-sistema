@@ -1,9 +1,9 @@
 {
- "version": "1.1.24",
+ "version": "1.1.25",
  "files": {
   "index.html": "f5463af69421c8462ba1c1afbe3cf693416232adf6f1edc30d199929b534190c",
-  "app.js": "0dbc0dc4140fb2b8dbe66d7d7e802aa0e7b9bddd0b56af3f9c9fee1da6e646eb",
+  "app.js": "922d1e39f26dd7d7081e8d92221d68a17acf77c5257853655c5a1404a88f60aa",
   "style.css": "ab9af3b716e7fec4a0a7e7d79d4edb3fdab1844ac0ccb9ed80d056e343714c8f"
  },
- "notes": "Tocando agora: aceita padrao.json para preencher emissora, frequencia e municipio"
+ "notes": "Atualizar banco: escolha da aba e mostra a pasta exata que sera lida"
 }
