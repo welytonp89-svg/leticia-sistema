@@ -1,9 +1,9 @@
 {
- "version": "1.1.21",
+ "version": "1.1.22",
  "files": {
   "index.html": "a9c74227b595f786278aae35924e5285b574d71c5d367ecb743fbcdd13d0f04f",
-  "app.js": "9c43da3ef9185af96d74930fcbdbe62e6f50dcc85272045284a66642f6c5d0eb",
+  "app.js": "e099e5898482cf35f671820a2834221028fb71c4fb3ed3f1ada692756f788a95",
   "style.css": "d4a5e21d38c068645c952aaa7cb8db5b2ea625f2eeced0f9e48d227f7ff1d087"
  },
- "notes": "Corrige a hora certa: agora toca as vozes de relogio em WAV ADPCM (Radiovision); procura de musica ao digitar; WhatsApp com Voltar"
+ "notes": "Banco nao e mais relido sozinho na abertura; WhatsApp carrega depois; busca mais rapida; hora certa com vozes ADPCM"
 }
