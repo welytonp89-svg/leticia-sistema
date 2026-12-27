@@ -1,9 +1,9 @@
 {
- "version": "1.1.25",
+ "version": "1.1.26",
  "files": {
   "index.html": "f5463af69421c8462ba1c1afbe3cf693416232adf6f1edc30d199929b534190c",
-  "app.js": "922d1e39f26dd7d7081e8d92221d68a17acf77c5257853655c5a1404a88f60aa",
+  "app.js": "0bf0cc887d17b726775334591302d62c1f20cf63b394cbd0dd558adc07337e09",
   "style.css": "ab9af3b716e7fec4a0a7e7d79d4edb3fdab1844ac0ccb9ed80d056e343714c8f"
  },
- "notes": "Atualizar banco: escolha da aba e mostra a pasta exata que sera lida"
+ "notes": "Gerar Programacao: duracao total em horas (4, 5, 6, 8...)"
 }
