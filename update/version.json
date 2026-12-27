@@ -1,9 +1,9 @@
 {
- "version": "1.1.20",
+ "version": "1.1.21",
  "files": {
   "index.html": "a9c74227b595f786278aae35924e5285b574d71c5d367ecb743fbcdd13d0f04f",
-  "app.js": "fb67dab3cbe60b2ca361e7cee5b94f711f72c794448d538744d22311a46d76a5",
+  "app.js": "9c43da3ef9185af96d74930fcbdbe62e6f50dcc85272045284a66642f6c5d0eb",
   "style.css": "d4a5e21d38c068645c952aaa7cb8db5b2ea625f2eeced0f9e48d227f7ff1d087"
  },
- "notes": "Procura de musica que filtra ao digitar (Ctrl+L, Esc limpa); WhatsApp com fonte menor e botao Voltar; biblioteca menor"
+ "notes": "Corrige a hora certa: agora toca as vozes de relogio em WAV ADPCM (Radiovision); procura de musica ao digitar; WhatsApp com Voltar"
 }
