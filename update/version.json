@@ -1,9 +1,9 @@
 {
- "version": "1.1.17",
+ "version": "1.1.18",
  "files": {
-  "index.html": "19e94d5dc2c979d2377674dd4fec9411005f086dd74cd0b98dfd0895a97965e7",
-  "app.js": "0cac18adfe383bc414230a9bfcfe808f61dcaa46272259a93ab42c65bd4ebaa3",
-  "style.css": "6df79caa826bd699b928550e6ccfffee52ce80cfbe47169aa3472cb60f719755"
+  "index.html": "1fd2496a62d134edd8a1212f2609296fde32525f6a27fe7dc8d14f7bf3d5b357",
+  "app.js": "f18c849f1a729107c96c268b7c4420df4174b988a8759c8935d6b5bffc51c715",
+  "style.css": "55d92c1fad3bd41f6c525d6649d52206fa95a882e9f31bbf30d082514308ce86"
  },
- "notes": "Hora certa toca na hora (sem musica no ar toca na hora; com musica toca quando acaba, no maximo 2 min depois)"
+ "notes": "Layout enxuto: sem temperatura, relogio menor, botoes pequenos, janela do WhatsApp embaixo; hora certa toca na hora"
 }

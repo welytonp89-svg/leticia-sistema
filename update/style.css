@@ -300,3 +300,22 @@ input[type=checkbox]{accent-color:var(--cy2);width:13px;height:13px}
 #touv.on{position:fixed;z-index:60;left:5%;top:4%;width:90%;height:90%;margin:0;border:2px solid #2ee572;box-shadow:0 0 0 9999px rgba(0,0,0,.55)}
 .whatshead{display:flex;align-items:center;justify-content:space-between;background:#0d2a1c;color:#d8ffe9;padding:4px 10px;font:bold 12px Segoe UI,Arial,sans-serif}
 .whatshead button{background:#1b5e3c;color:#fff;border:1px solid #2ee572;padding:2px 12px;cursor:pointer}
+
+/* ---- layout enxuto: sem temperatura, relógio menor, botões pequenos e WhatsApp embaixo ---- */
+#temp{display:none}
+#mid{grid-template-columns:340px 1fr}
+#bottom{grid-template-columns:340px 1fr 380px}
+#app{grid-template-rows:minmax(150px,1fr) minmax(245px,auto) 300px}
+#clockbox{flex:0 0 auto;min-height:0;height:66px;padding:3px 8px}
+#clock{font-size:30px;line-height:40px}
+#clock small{font-size:16px}
+#cmds{display:flex;flex-direction:column;gap:5px;padding:6px}
+#cmds .cmdrow{display:flex;gap:4px;flex:0 0 auto}
+#cmds .cmdrow button{flex:1;font-size:10px;padding:3px 4px;letter-spacing:0}
+#whatsbox{flex:1;min-height:0;display:flex;flex-direction:column;background:#06101d;border:1px solid var(--edge2);overflow:hidden}
+#whatsbox .whatshead{padding:2px 6px;font-size:10px}
+#whatsbox .whatshead button{flex:none;font-size:10px;padding:1px 8px}
+#whatsbox webview{flex:1;min-height:0;width:100%;border:0;background:#111}
+#whatsbox.big{position:fixed;z-index:60;left:5%;top:4%;width:90%;height:90%;border:2px solid #2ee572;box-shadow:0 0 0 9999px rgba(0,0,0,.55)}
+#whatsbox.big .whatshead{font-size:13px;padding:5px 12px}
+.whatshead.novo span{color:#2ee572}

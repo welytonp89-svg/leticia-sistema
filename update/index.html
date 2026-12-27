@@ -67,18 +67,17 @@
   <!-- BAIXO -->
   <section id="bottom">
     <div id="cmds" class="panel">
-      <button id="bSalvar">Salvar Programação</button>
-      <button id="bCarregar">Carregar Programação</button>
-      <button id="bRelatorio">Relatório de Irradiação e Áudios</button>
-      <button id="bAleatoria">Gerar Programação</button>
-      <button id="bProg">Programação Externa</button>
-      <button id="bOpcoes">Opções &amp; Preferências</button>
+      <div class="cmdrow"><button id="bAleatoria">Gerar Programação</button><button id="bOpcoes">Opções &amp; Preferências</button></div>
+      <div id="whatsbox">
+        <div class="whatshead"><span id="whatsT">WhatsApp dos ouvintes</span><button id="whatsBig" title="Abrir em tela grande">Ampliar</button></div>
+        <div id="whatsmsg" class="whatsmsg">Carregando o WhatsApp...</div>
+      </div>
+      <div style="display:none"><button id="bSalvar"></button><button id="bCarregar"></button><button id="bRelatorio"></button><button id="bProg"></button></div>
     </div>
     <div id="texts" class="panel">
-      <div class="ttabs"><button class="tt on" data-t="msg">Mensagens e Texto</button><button class="tt" data-t="ouv" id="ttOuv">Ouvintes</button><button class="tt" data-t="fut">Prg. Futuras/Atrasadas</button></div>
+      <div class="ttabs"><button class="tt on" data-t="msg">Mensagens e Texto</button><button class="tt" data-t="fut">Prg. Futuras/Atrasadas</button></div>
       <div id="tmsg" class="tpane on"><div id="palshow"></div><textarea id="msgarea" spellcheck="false" placeholder="Digite aqui os recados, textos do locutor e avisos."></textarea></div>
-      <div id="touv" class="tpane"><div id="whatsmsg" class="whatsmsg">Carregando o WhatsApp...</div></div>
-      <div id="tfut" class="tpane"><div id="futlist"></div></div>
+            <div id="tfut" class="tpane"><div id="futlist"></div></div>
       <div class="statusbar"><span id="sbTime">00:00:00</span><span id="sbMode" title="Clique para alternar AUTO / MANUAL">AUTO</span><span id="sbVol" title="Volume geral">100%</span><span id="sbUpd" style="display:none;color:#ffd23b;cursor:pointer" title="Clique para reiniciar e aplicar"></span><input id="volrange" type="range" min="0" max="100" value="100"></div>
     </div>
     <div id="transport" class="panel">
