@@ -1,9 +1,9 @@
 {
- "version": "1.1.26",
+ "version": "1.1.27",
  "files": {
   "index.html": "f5463af69421c8462ba1c1afbe3cf693416232adf6f1edc30d199929b534190c",
-  "app.js": "0bf0cc887d17b726775334591302d62c1f20cf63b394cbd0dd558adc07337e09",
+  "app.js": "caea1f63b7e603c8a496be1f48d4eb157dec4ea3b0f151971b71666639f046e5",
   "style.css": "ab9af3b716e7fec4a0a7e7d79d4edb3fdab1844ac0ccb9ed80d056e343714c8f"
  },
- "notes": "Gerar Programacao: duracao total em horas (4, 5, 6, 8...)"
+ "notes": "Gerar Programacao: etapas com a cada N musicas (vinheta a cada 1, comercial a cada 5)"
 }
