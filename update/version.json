@@ -1,9 +1,9 @@
 {
- "version": "1.1.27",
+ "version": "1.1.28",
  "files": {
   "index.html": "f5463af69421c8462ba1c1afbe3cf693416232adf6f1edc30d199929b534190c",
-  "app.js": "caea1f63b7e603c8a496be1f48d4eb157dec4ea3b0f151971b71666639f046e5",
+  "app.js": "414c5ebda8556185e7c2aa3c131efc9a2abd3981a78ddf802b725ef09375cc51",
   "style.css": "ab9af3b716e7fec4a0a7e7d79d4edb3fdab1844ac0ccb9ed80d056e343714c8f"
  },
- "notes": "Gerar Programacao: etapas com a cada N musicas (vinheta a cada 1, comercial a cada 5)"
+ "notes": "Gerar Programacao: nova etapa Hora certa (a cada N musicas, voz escolhida)"
 }
