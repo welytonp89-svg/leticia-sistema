@@ -1,9 +1,9 @@
 {
- "version": "1.1.28",
+ "version": "1.1.29",
  "files": {
   "index.html": "f5463af69421c8462ba1c1afbe3cf693416232adf6f1edc30d199929b534190c",
-  "app.js": "414c5ebda8556185e7c2aa3c131efc9a2abd3981a78ddf802b725ef09375cc51",
+  "app.js": "38a9802dcdf416f3402f38fe90f3793a458222e6935a9151b0bd17f3cf2b6856",
   "style.css": "ab9af3b716e7fec4a0a7e7d79d4edb3fdab1844ac0ccb9ed80d056e343714c8f"
  },
- "notes": "Gerar Programacao: nova etapa Hora certa (a cada N musicas, voz escolhida)"
+ "notes": "WhatsApp dos ouvintes: a conversa aberta ocupa o painel inteiro"
 }
