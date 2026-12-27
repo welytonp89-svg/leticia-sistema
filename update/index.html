@@ -76,9 +76,10 @@
   <!-- BAIXO -->
   <section id="bottom">
     <div id="texts" class="panel">
-      <div class="ttabs"><button class="tt on" data-t="msg">Mensagens e Texto</button><button class="tt" data-t="fut">Prg. Futuras/Atrasadas</button></div>
+      <div class="ttabs"><button class="tt on" data-t="msg">Mensagens e Texto</button><button class="tt" data-t="fut">Prg. Futuras/Atrasadas</button><button class="tt" id="ttRec" data-t="rec">Ouvintes</button></div>
       <div id="tmsg" class="tpane on"><div id="palshow"></div><textarea id="msgarea" spellcheck="false" placeholder="Digite aqui os recados, textos do locutor e avisos."></textarea></div>
             <div id="tfut" class="tpane"><div id="futlist"></div></div>
+            <div id="trec" class="tpane"><div class="rechead"><span>Mensagens dos ouvintes (chegam do WhatsApp)</span><button id="recLimpar">Limpar lista</button></div><div id="reclist"></div></div>
       <div class="statusbar"><span id="sbTime">00:00:00</span><span id="sbMode" title="Clique para alternar AUTO / MANUAL">AUTO</span><span id="sbVol" title="Volume geral">100%</span><span id="sbUpd" style="display:none;color:#ffd23b;cursor:pointer" title="Clique para reiniciar e aplicar"></span><input id="volrange" type="range" min="0" max="100" value="100"></div>
     </div>
     <div id="transport" class="panel">
