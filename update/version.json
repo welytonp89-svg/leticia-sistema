@@ -1,9 +1,9 @@
 {
- "version": "1.1.22",
+ "version": "1.1.23",
  "files": {
-  "index.html": "a9c74227b595f786278aae35924e5285b574d71c5d367ecb743fbcdd13d0f04f",
-  "app.js": "e099e5898482cf35f671820a2834221028fb71c4fb3ed3f1ada692756f788a95",
-  "style.css": "d4a5e21d38c068645c952aaa7cb8db5b2ea625f2eeced0f9e48d227f7ff1d087"
+  "index.html": "f5463af69421c8462ba1c1afbe3cf693416232adf6f1edc30d199929b534190c",
+  "app.js": "5c10980ef39dd2a4f8d6962561e110e488b4316030330742488443efc8b3dcec",
+  "style.css": "ab9af3b716e7fec4a0a7e7d79d4edb3fdab1844ac0ccb9ed80d056e343714c8f"
  },
- "notes": "Banco nao e mais relido sozinho na abertura; WhatsApp carrega depois; busca mais rapida; hora certa com vozes ADPCM"
+ "notes": "WhatsApp encostado no relogio; rodape mais baixo; Play toca do primeiro item; coluna de tempo fixa como no Radiovision"
 }
