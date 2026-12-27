@@ -319,3 +319,4 @@ input[type=checkbox]{accent-color:var(--cy2);width:13px;height:13px}
 #whatsbox.big{position:fixed;z-index:60;left:5%;top:4%;width:90%;height:90%;border:2px solid #2ee572;box-shadow:0 0 0 9999px rgba(0,0,0,.55)}
 #whatsbox.big .whatshead{font-size:13px;padding:5px 12px}
 .whatshead.novo span{color:#2ee572}
+#app{grid-template-rows:210px minmax(245px,1fr) 300px}

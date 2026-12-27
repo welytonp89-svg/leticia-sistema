@@ -1,9 +1,9 @@
 {
- "version": "1.1.18",
+ "version": "1.1.19",
  "files": {
   "index.html": "1fd2496a62d134edd8a1212f2609296fde32525f6a27fe7dc8d14f7bf3d5b357",
   "app.js": "f18c849f1a729107c96c268b7c4420df4174b988a8759c8935d6b5bffc51c715",
-  "style.css": "55d92c1fad3bd41f6c525d6649d52206fa95a882e9f31bbf30d082514308ce86"
+  "style.css": "4b35a92f4e85b65fa02d93c2e4e83bc0fe1fe7d36fa3907118e5f2c2a0504053"
  },
- "notes": "Layout enxuto: sem temperatura, relogio menor, botoes pequenos, janela do WhatsApp embaixo; hora certa toca na hora"
+ "notes": "Biblioteca menor (mais espaco para a programacao); layout enxuto com WhatsApp embaixo; hora certa toca na hora"
 }
