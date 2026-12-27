@@ -16,10 +16,11 @@
     <div id="wbtns"><button id="wMin" title="Minimizar">&#8211;</button><button id="wClose" title="Fechar">&#10005;</button></div>
     <div id="libbody">
       <div id="folders">
-        <div class="hdr"><b>Pastas</b><input id="fsearch" placeholder="buscar..." spellcheck="false"><button id="fok" title="Aplicar seleção">ok</button></div>
+        <div class="hdr"><b>Pastas</b></div>
         <div id="folderlist"></div>
       </div>
       <div id="files">
+        <div class="sbar"><span class="lupa">&#128269;</span><input id="fsearch" placeholder="Procurar música (digite uma letra e já filtra)" spellcheck="false" autocomplete="off"><button id="fclr" title="Limpar a procura (Esc)">&#10005;</button><button id="fok" style="display:none">ok</button></div>
         <div class="thead"><span class="c0"></span><span class="c1">NOME DO ARQUIVO</span><span class="c2">DURAÇÃO</span></div>
         <div id="filelist"></div>
       </div>
@@ -69,7 +70,7 @@
     <div id="cmds" class="panel">
       <div class="cmdrow"><button id="bAleatoria">Gerar Programação</button><button id="bOpcoes">Opções &amp; Preferências</button></div>
       <div id="whatsbox">
-        <div class="whatshead"><span id="whatsT">WhatsApp dos ouvintes</span><button id="whatsBig" title="Abrir em tela grande">Ampliar</button></div>
+        <div class="whatshead"><span id="whatsT">WhatsApp dos ouvintes</span><span><button id="whatsVoltar" title="Voltar para a lista de contatos">&#9664; Voltar</button> <button id="whatsBig" title="Abrir em tela grande">Ampliar</button></span></div>
         <div id="whatsmsg" class="whatsmsg">Carregando o WhatsApp...</div>
       </div>
       <div style="display:none"><button id="bSalvar"></button><button id="bCarregar"></button><button id="bRelatorio"></button><button id="bProg"></button></div>
